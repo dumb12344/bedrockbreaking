@@ -1,0 +1,18 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "me.dumb12344.bedrockbreaking.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "refmap": "bedrockbreaking.refmap.json",
+  "mixins": [
+    "BlocksMixin"
+  ],
+  "client": [
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}
